@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CodexaAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- ... muut väriattribuutit ... -->
+
+        <!-- Status bar color -->
+        <!-- Aseta tämä läpinäkyväksi, vaikka hallitsisit sitä myös koodissa -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Salli ikkunan piirtyä statuspalkin alle -->
+        <!-- Nämä ovat tärkeitä, jotta koodin muutokset toimivat odotetusti -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowTranslucentStatus">false</item> <!-- Varmista, että tämä on false, jos hallitset täysin koodissa -->
+    </style>
+</resources>
+

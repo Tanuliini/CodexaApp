@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CodexaAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- ... muut itemit ... -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <!-- <item name="android:windowTranslucentStatus">false</item> --> <!-- Yleensä false, jos hallitset koodilla -->
+    </style>
+</resources>
+
